@@ -50,6 +50,7 @@
 |---|---|
 | Bank Management System | Java |
 | Blood Bank Management System | C# |
+| Cafe Management System | C# |
 | Relief Hub | HTML, CSS, JavaScript |
 | ChatHub | Android, Firebase |
 
