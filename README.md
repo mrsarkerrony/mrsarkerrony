@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Rabby Sarker Rony</h1>
 
 <h3 align="center">
-  CSE Student at AIUB | Aspiring Software Engineer
+  CSE Student at AIUB | Aspiring Ai + Software Engineer
 </h3>
 
 <p align="center">
