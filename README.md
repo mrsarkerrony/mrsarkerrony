@@ -1,10 +1,5 @@
 
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Rabby%20Sarker%20Rony&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20%26%20Software%20Engineer&descAlignY=58&descSize=18"
-    width="100%"
-  />
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Rabby Sarker Rony</h1>
 
